@@ -1,0 +1,173 @@
+.dashboardContainer {
+  width: 100%;
+  padding: 15px 30px;
+}
+
+.dashboardContainer > h2 {
+  font-weight: 550;
+  margin-top: 40px;
+}
+
+.dashboardContainer > h3 {
+  font-weight: 550;
+  font-size: 20px;
+  color: var(--primary);
+}
+
+.reportsContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.reportsContainer > div {
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+.reportsContainer > div > div {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.reportsContainer > div > h2 {
+  font-weight: 550;
+  margin-top: 10px;
+}
+.reportsContainer > div > p {
+  color: gray;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-size: 16px;
+  font-weight: 550;
+}
+.reportsContainer > div > span {
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 550;
+}
+
+.reportsContainer > div > div > svg {
+  font-size: 40px;
+  color: white;
+}
+
+.red {
+  background-color: #ffe2e6;
+}
+
+.red > div {
+  background-color: #fa5a7d;
+}
+.yellow {
+  background-color: #ffe6b5;
+}
+
+.yellow > div {
+  background-color: #fa5a7d;
+}
+.blue {
+  background-color: #5d60ef66;
+}
+
+.blue > div {
+  background-color: #5d60ef;
+}
+.brown {
+  background-color: #71357b66;
+}
+
+.brown > div {
+  background-color: #71357b;
+}
+
+.snapshotContainer {
+  display: flex;
+  column-gap: 30px;
+  margin-top: 30px;
+}
+.snapshotContainer > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.snapshotContainer > div > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+}
+
+.snapshotContainer > div > h3 {
+  margin-top: 7px;
+  font-weight: 600;
+}
+
+.snapshotContainer > div > span {
+  font-size: 14px;
+  font-weight: 550;
+  margin-bottom: 4px;
+  margin-bottom: 12px;
+}
+.snapshotContainer > div > h1 {
+  font-size: 40px;
+}
+
+.snapshotContainer > div > div > svg {
+  color: white;
+  font-size: 60px;
+}
+
+.orange {
+  background-color: #ff7556;
+}
+.orangeDiv > h1 {
+  color: #ff7556;
+}
+.lblue {
+  background-color: #39a1ea;
+}
+.lblueDiv > h1 {
+  color: #39a1ea;
+}
+.green {
+  background-color: #29ab91;
+}
+.greenDiv > h1 {
+  color: #29ab91;
+}
+.nblue {
+  background-color: #405088;
+}
+.nblueDiv > h1 {
+  color: #405088;
+  text-align: center;
+}
+.nblueDiv > p {
+  color: #405088;
+  text-align: center;
+  font-size: 13px;
+  margin-top: -7px;
+  font-weight: bold;
+}
+.lorange {
+  background-color: #fdb557;
+}
+.lorangeDiv > h1 {
+  color: #fdb557;
+  text-align: center;
+}
+.lorangeDiv > p {
+  color: #fdb557;
+  text-align: center;
+  font-size: 13px;
+  margin-top: -7px;
+  font-weight: bold;
+}

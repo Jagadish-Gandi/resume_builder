@@ -1,0 +1,91 @@
+.contactUsContainer {
+  padding: 30px;
+}
+.contactUsContainer > h2 {
+  font-weight: 550;
+}
+.contactUsContainer > p {
+  width: 75%;
+  margin-top: 12px;
+  line-height: 22px;
+}
+.emailSupportHouseContainer {
+  display: flex;
+  align-items: stretch;
+  column-gap: 40px;
+  margin-top: 40px;
+}
+.emailSupportHouseContainer > div {
+  flex: 1;
+  background-color: #6f00ff4d;
+  padding: 20px;
+  border-radius: 20px;
+}
+.emailSupportHouseContainer > div > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 7px;
+  font-size: 22px;
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+.emailSupportHouseContainer > div > div > svg {
+  font-size: 30px;
+}
+
+.emailSupportHouseContainer > div > p {
+  margin-bottom: 10px;
+}
+.emailSupportHouseContainer > div > p > span {
+  color: var(--primary);
+  font-weight: 550;
+}
+
+.haveAQueryContainer {
+  border: 1px solid var(--primary);
+  border-radius: 10px;
+  margin-top: 40px;
+}
+.haveAQueryContainer > div {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  font-size: 30px;
+  color: var(--primary);
+}
+
+.haveAQueryContainer > div > svg {
+  font-size: 70px;
+  color: var(--primary);
+}
+
+.haveAQueryContainer > textarea {
+  width: 900px;
+  height: 120px;
+  margin-left: 80px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+}
+
+.buttonContainer {
+  margin-top: 40px;
+  display: flex;
+  column-gap: 30px;
+}
+.buttonContainer > button {
+  width: 120px;
+  padding: 10px;
+  border: 1px solid var(--primary);
+  border-radius: 7px;
+  outline: none;
+  font-size: 16px;
+  color: var(--primary);
+  cursor: pointer;
+  background-color: transparent;
+}
+.buttonContainer > button:hover {
+  background-color: var(--primary);
+  color: white;
+}

@@ -1,0 +1,260 @@
+.howToContainer {
+  padding: 30px 60px 30px 60px;
+}
+
+.whyChooseUsContainer {
+  margin-bottom: 70px;
+}
+
+.whyChooseUsContainer > h1 {
+  background: #ffffff;
+  background: linear-gradient(to bottom, #ffffff 10%, #a560ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-size: 65px;
+  font-weight: 550;
+}
+.whyChooseUsContainer > h2 {
+  color: white;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 30px;
+  font-weight: lighter;
+  margin-bottom: 25px;
+}
+
+.whyChooseUsContainer h1,
+.whyChooseUsContainer h2 {
+  transform: scale(0.5);
+  opacity: 0;
+  transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+}
+
+.whyChooseUsContainer h1.animatedTitle,
+.whyChooseUsContainer h2.animatedSubtitle {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.stepsHowToContainer {
+  width: 80%;
+  margin: auto;
+  margin-bottom: 50px;
+}
+.stepsHowToContainer > .steps {
+  border: 1px solid grey;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.stepsHowToContainer > div > div {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  background: #ffffff;
+  background: linear-gradient(to bottom, #ffffff 5%, #a560ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.stepsHowToContainer > div > div > svg {
+  color: white;
+  font-size: 28px;
+}
+
+.stepsHowToContainer > div > p {
+  width: 85%;
+  margin: auto;
+  color: white;
+  font-size: 24px;
+  font-weight: 200;
+  text-align: center;
+}
+
+.arrowDownDiv {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+.arrowDownDiv > svg {
+  color: white;
+  font-size: 75px;
+}
+
+.resumeCheckerCta {
+  display: flex;
+  justify-content: center;
+}
+
+.resumeCheckerCta > .resumeCheckerButton {
+  display: flex;
+  align-items: center;
+  margin: auto;
+  column-gap: 7px;
+}
+
+.resumeCheckerButton {
+  padding: 20px 30px;
+  border-radius: 50px;
+  border: 1px solid #616161;
+  background-color: transparent;
+  color: #fff;
+  font-size: 1.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.resumeCheckerButton:hover {
+  background: #ffffff;
+  background: linear-gradient(to bottom, #ffffff 10%, #a560ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  border: 2px solid #a560ff;
+}
+
+@media screen and (max-width: 768px) {
+  .howToContainer {
+    padding: 20px;
+  }
+
+  .whyChooseUsContainer {
+    margin-bottom: 40px;
+  }
+
+  .whyChooseUsContainer > h1 {
+    color: white;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 550;
+  }
+  .whyChooseUsContainer > h2 {
+    color: white;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 17px;
+    font-weight: lighter;
+    margin-bottom: 25px;
+  }
+
+  .stepsHowToContainer {
+    width: 100%;
+    margin: auto;
+    margin-bottom: 50px;
+  }
+  .stepsHowToContainer > .steps {
+    border: 1px solid grey;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  }
+  .stepsHowToContainer > div > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    column-gap: 10px;
+    color: #a577e1;
+    font-size: 20px;
+    font-weight: 550;
+    text-align: center;
+  }
+
+  .stepsHowToContainer > div > div > svg {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .stepsHowToContainer > div > p {
+    width: 100%;
+    margin: auto;
+    color: white;
+    font-size: 16px;
+    font-weight: 200;
+    text-align: center;
+  }
+
+  .arrowDownDiv {
+    display: flex;
+    justify-content: center;
+    margin: 7px 0;
+  }
+  .arrowDownDiv > svg {
+    color: white;
+    font-size: 35px;
+  }
+
+  .resumeCheckerCta {
+    display: flex;
+    justify-content: center;
+  }
+
+  .resumeCheckerCta > .resumeCheckerButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    column-gap: 7px;
+  }
+
+  .resumeCheckerButton {
+    width: 100%;
+    padding: 15px;
+    border-radius: 50px;
+    border: 1px solid #616161;
+    background-color: transparent;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+}
+
+.steps {
+  opacity: 0;
+  transition: all 0.8s ease-out;
+}
+
+.slideInLeft {
+  opacity: 1;
+  transform: translateX(0);
+  animation: slideInFromLeft 0.8s ease-out forwards;
+}
+
+.slideInRight {
+  opacity: 1;
+  transform: translateX(0);
+  animation: slideInFromRight 0.8s ease-out forwards;
+}
+
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-300px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(300px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

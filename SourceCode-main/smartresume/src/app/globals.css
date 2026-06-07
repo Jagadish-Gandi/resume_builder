@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+:root {
+  --primary: #271243;
+  background: #271243;
+  background: linear-gradient(to right, #271243 0%, #000000 100%);
+  --text: #6f01ff;
+}
+
+.contentWrapper {
+  min-height: 100vh;
+  overflow-x: hidden;
+}

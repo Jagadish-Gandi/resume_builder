@@ -1,0 +1,293 @@
+.footerContainer {
+  background-color: var(--text);
+  border-top-left-radius: 75px;
+  border-top-right-radius: 75px;
+  padding: 40px 80px 20px 80px;
+}
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid rgb(192, 192, 192);
+  padding-bottom: 30px;
+}
+.footerDivLeft > img {
+  width: 150px;
+}
+.footerDivLeft > p {
+  font-size: 20px;
+  font-weight: lighter;
+  color: white;
+  margin-top: 25px;
+}
+
+.footerDivRight {
+  display: flex;
+  flex-direction: column;
+}
+.footerDivRight > h3 {
+  font-size: 20px;
+  font-weight: lighter;
+  color: white;
+  margin-bottom: 10px;
+}
+.footerDivRight > p {
+  font-size: 17px;
+  font-weight: 550;
+  color: white;
+  margin-bottom: 20px;
+}
+.footerDivRight > div {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.footerDivRight > div > input {
+  width: 300px;
+  height: 40px;
+  border-radius: 10px;
+  padding: 0 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+.footerDivRight > div > button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  height: 40px;
+  margin-left: 7px;
+  background-color: white;
+  color: black;
+  border: none;
+  outline: none;
+  border: 1px solid var(--text);
+}
+.footerDivRight > div > button:hover {
+  background-color: var(--text);
+  color: white;
+  border: 1px solid white;
+}
+
+.footerDivMiddle > h3 {
+  color: white;
+  font-weight: 500;
+}
+
+.footerDivMiddle > ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.footerDivMiddle > ul > li {
+  color: white;
+  font-size: 16px;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  column-gap: 5px;
+}
+.footerDivMiddle > ul > li > a {
+  color: white;
+  font-size: 16px;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  column-gap: 5px;
+  text-decoration: none;
+}
+.footerDivMiddle > ul > li:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.footerDivMiddle > ul > li > a:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.footerDivLeft {
+  flex: 1.5;
+}
+.footerDivMiddle {
+  flex: 1;
+  margin-left: 40px;
+}
+.footerDivRight {
+  flex: 2;
+}
+
+.footerBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+.footerBottom > p {
+  color: white;
+  font-size: 18px;
+  font-weight: lighter;
+}
+
+.footerLinks {
+  display: flex;
+  gap: 25px;
+}
+
+.footerLinks p {
+  color: white;
+  text-decoration: none;
+  font-weight: 300;
+  font-size: 16px;
+}
+
+.footerLinks p:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .footerContainer {
+    background-color: var(--text);
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    padding: 20px;
+  }
+  .footerContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid rgb(192, 192, 192);
+    padding-bottom: 10px;
+  }
+  .footerDivLeft > img {
+    width: 100px;
+  }
+  .footerDivLeft > p {
+    font-size: 16px;
+    font-weight: lighter;
+    line-height: 24px;
+    color: white;
+    margin-top: 15px;
+  }
+
+  .footerDivRight {
+    display: flex;
+    flex-direction: column;
+    margin-top: 14px;
+  }
+  .footerDivRight > h3 {
+    font-size: 15px;
+    font-weight: lighter;
+    color: white;
+    margin-bottom: 10px;
+  }
+  .footerDivRight > p {
+    font-size: 15px;
+    font-weight: 550;
+    color: white;
+    margin-bottom: 10px;
+  }
+  .footerDivRight > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .footerDivRight > div > input {
+    width: 100%;
+    height: 35px;
+    border-radius: 10px;
+    padding: 0 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+  }
+  .footerDivRight > div > button {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 35px;
+    margin-left: 0px;
+    background-color: white;
+    color: black;
+    border: none;
+    outline: none;
+    border: 1px solid var(--text);
+    margin-top: 10px;
+  }
+  .footerDivRight > div > button:hover {
+    background-color: var(--text);
+    color: white;
+    border: 1px solid white;
+  }
+
+  .footerDivMiddle > h3 {
+    font-size: 17px;
+    color: white;
+    font-weight: 500;
+    margin-top: 10px;
+  }
+
+  .footerDivMiddle > ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+  }
+  .footerDivMiddle > ul > li {
+    color: white;
+    font-size: 16px;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    column-gap: 5px;
+  }
+  .footerDivMiddle > ul > li:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .footerDivLeft {
+    flex: 1.5;
+  }
+  .footerDivMiddle {
+    flex: 1;
+    margin-left: 0px;
+  }
+  .footerDivRight {
+    flex: 2;
+  }
+
+  .footerBottom {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .footerBottom > p {
+    color: white;
+    font-size: 16px;
+    font-weight: lighter;
+  }
+
+  .footerLinks {
+    display: flex;
+    gap: 25px;
+  }
+
+  .footerLinks p {
+    color: white;
+    text-decoration: none;
+    font-weight: 300;
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  .footerLinks p:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}

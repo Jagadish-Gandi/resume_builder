@@ -1,0 +1,90 @@
+/* Unified Policy Page CSS with scoped element selectors */
+
+.page {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 32px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(30, 39, 51, 0.5);
+  color: #e0e0e0;
+}
+
+/* Headings */
+.page > h2 {
+  font-size: 2.3rem;
+  margin-bottom: 20px;
+  color: #ffffff; /* white */
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.page > h3 {
+  font-size: 1.25rem;
+  margin-top: 30px;
+  margin-bottom: 12px;
+  color: #cccccc; /* light grey */
+  font-weight: 600;
+}
+
+/* Paragraphs */
+.page > p {
+  font-size: 1.075rem;
+  color: #d0d0d0; /* medium light grey */
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+/* Lists */
+.page > ul,
+.page > ol {
+  margin-bottom: 20px;
+  padding-left: 20px;
+  color: #b0b0b0; /* lighter grey for list content */
+}
+
+.page > ul > li,
+.page > ol > li {
+  font-size: 1.07rem;
+  margin-bottom: 8px;
+  line-height: 1.55;
+}
+
+/* List styles */
+.page > ol {
+  list-style-type: decimal;
+}
+
+.page > ul {
+  list-style-type: disc;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .page {
+    padding: 16px 10px;
+    max-width: 98vw;
+  }
+  .page > h2 {
+    font-size: 1.7rem;
+  }
+  .page > h3 {
+    font-size: 1.1rem;
+  }
+  .page > p,
+  .page > ul > li,
+  .page > ol > li {
+    font-size: 1rem;
+  }
+}
+
+/* Links inside page */
+.page a {
+  color: #a0c8ff; /* soft sky blue */
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.page a:hover {
+  color: #ffffff;
+  text-decoration: underline wavy;
+}

@@ -1,0 +1,390 @@
+.scoreContainer {
+  padding: 30px 60px 30px 60px;
+}
+
+.scoreDetailContainer {
+  margin-bottom: 70px;
+}
+
+.scoreDetailContainer > h1 {
+  color: white;
+  text-align: center;
+  font-size: 65px;
+  font-weight: 550;
+}
+
+.resumeCheckerCta {
+  display: flex;
+  justify-content: center;
+}
+
+.resumeCheckerCta > .resumeCheckerButton {
+  display: flex;
+  align-items: center;
+  margin: auto;
+  column-gap: 7px;
+}
+
+.resumeCheckerButton {
+  padding: 20px 30px;
+  border-radius: 50px;
+  border: 1px solid #616161;
+  background-color: transparent;
+  color: #fff;
+  font-size: 1.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.progressRing {
+  position: relative;
+  width: 250px;
+  height: 250px;
+}
+
+.circleSvg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.circleBackground {
+  fill: transparent;
+  stroke: transparent; /* Fully transparent */
+  stroke-width: 12;
+}
+
+.circleProgress {
+  fill: transparent;
+  stroke: #0cff52;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.scoreValue {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3.25rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.scoreText {
+  font-size: 2rem;
+  color: #fff;
+  font-weight: 500;
+  margin: 30px 0;
+}
+
+.progresscontainer {
+  width: 80%;
+  background-color: #ffffff;
+  border-radius: 999px;
+  position: relative;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.filler {
+  background-color: #ff6b3c;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease-in-out;
+}
+
+.greenfiller {
+  background-color: #43a048;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease-in-out;
+}
+.purplefiller {
+  background-color: #6200ee;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease-in-out;
+}
+.redfiller {
+  background-color: #d91a60;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease-in-out;
+}
+
+.label {
+  position: absolute;
+  right: 10px;
+  font-weight: bold;
+  color: #000;
+}
+
+.headingP {
+  padding-left: 90px;
+  color: var(--text);
+  font-size: 1.75em;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.breakdownHeading {
+  color: white;
+  padding-left: 90px;
+  margin-top: 30px;
+  font-size: 2rem;
+  font-weight: 500;
+}
+.breakdownSectionContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 100px;
+  padding-inline: 90px;
+  margin-top: 30px;
+  row-gap: 40px;
+  margin-bottom: 40px;
+}
+.breakdownSectionContainer > div > h2 {
+  color: white;
+  font-weight: 500;
+}
+.breakdownSectionContainer > div > p {
+  color: white;
+  font-size: 16px;
+  font-weight: 400;
+  margin: 15px 0;
+  line-height: 28px;
+}
+
+.extraFeaturesContainer {
+  padding-inline: 90px;
+  display: flex;
+  align-items: stretch;
+  column-gap: 20px;
+  margin-top: 50px;
+  margin-bottom: 80px;
+}
+
+.extraFeaturesContainer > div {
+  flex: 1;
+  padding: 20px 10px;
+  border: 1px solid grey;
+  border-radius: 14px;
+  font-size: 24px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-align: center;
+}
+.extraFeaturesContainer > div:hover {
+  background-color: rgb(27, 27, 27);
+}
+
+@media screen and (max-width: 768px) {
+  .scoreContainer {
+    padding: 20px;
+  }
+
+  .scoreDetailContainer {
+    margin-bottom: 40px;
+  }
+
+  .scoreDetailContainer > h1 {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 550;
+  }
+
+  .resumeCheckerCta {
+    display: flex;
+    justify-content: center;
+  }
+
+  .resumeCheckerCta > .resumeCheckerButton {
+    display: flex;
+    align-items: center;
+    margin: auto;
+    justify-content: center;
+    column-gap: 7px;
+  }
+
+  .resumeCheckerButton {
+    width: 100%;
+    padding: 14px;
+    border-radius: 50px;
+    border: 1px solid #616161;
+    background-color: transparent;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .progressRing {
+    position: relative;
+    width: 150px;
+    height: 150px;
+  }
+
+  .circleSvg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+  }
+
+  .circleBackground {
+    fill: transparent;
+    stroke: transparent; /* Fully transparent */
+    stroke-width: 10;
+  }
+
+  .circleProgress {
+    fill: transparent;
+    stroke: #0cff52;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.5s ease;
+  }
+
+  .scoreValue {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+    font-weight: 500;
+  }
+
+  .scoreText {
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: 500;
+    margin: 20px 0;
+  }
+
+  .progresscontainer {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 999px;
+    position: relative;
+    height: 20px;
+    display: flex;
+    align-items: center;
+  }
+
+  .filler {
+    background-color: #ff6b3c;
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.4s ease-in-out;
+  }
+
+  .greenfiller {
+    background-color: #43a048;
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.4s ease-in-out;
+  }
+  .purplefiller {
+    background-color: #6200ee;
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.4s ease-in-out;
+  }
+  .redfiller {
+    background-color: #d91a60;
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.4s ease-in-out;
+  }
+
+  .label {
+    position: absolute;
+    right: 10px;
+    font-weight: bold;
+    color: #000;
+  }
+
+  .headingP {
+    padding-left: 0px;
+    color: var(--text);
+    font-size: 1.4rem;
+    font-weight: 550;
+    margin-top: 10px;
+  }
+
+  .breakdownHeading {
+    color: white;
+    padding-left: 0px;
+    margin-top: 30px;
+    font-size: 1.5rem;
+    font-weight: 500;
+  }
+  .breakdownSectionContainer {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 0px;
+    padding-inline: 0px;
+    margin-top: 20px;
+    row-gap: 30px;
+    margin-bottom: 40px;
+  }
+  .breakdownSectionContainer > div > h2 {
+    color: white;
+    font-weight: 500;
+    font-size: 20px;
+  }
+  .breakdownSectionContainer > div > p {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 8px 0;
+    line-height: 24px;
+  }
+
+  .extraFeaturesContainer {
+    padding-inline: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    row-gap: 10px;
+    column-gap: 20px;
+    margin-top: 50px;
+    margin-bottom: 80px;
+  }
+
+  .extraFeaturesContainer > div {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid grey;
+    border-radius: 14px;
+    font-size: 18px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-align: center;
+  }
+  .extraFeaturesContainer > div:hover {
+    background-color: rgb(27, 27, 27);
+  }
+}

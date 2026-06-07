@@ -1,0 +1,289 @@
+.contactUsContainer {
+  padding: 30px 60px 30px 60px;
+}
+
+.whyChooseUsContainer {
+  margin-bottom: 70px;
+}
+
+.whyChooseUsContainer > h1 {
+  background: #ffffff;
+  background: linear-gradient(to bottom, #ffffff 10%, #a560ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-size: 50px;
+  font-weight: 550;
+}
+.whyChooseUsContainer > h2 {
+  width: 80%;
+  margin: auto;
+  color: white;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 30px;
+  font-weight: lighter;
+  margin-bottom: 25px;
+}
+
+.whyChooseUsContainer h1,
+.whyChooseUsContainer h2 {
+  transform: scale(0.5);
+  opacity: 0;
+  transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+}
+
+.whyChooseUsContainer h1.animatedTitle,
+.whyChooseUsContainer h2.animatedSubtitle {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.resumeCheckerCta {
+  display: flex;
+  justify-content: center;
+}
+
+.resumeCheckerCta > .resumeCheckerButton {
+  display: flex;
+  align-items: center;
+  margin: auto;
+  column-gap: 7px;
+}
+
+.resumeCheckerButton {
+  padding: 20px 30px;
+  border-radius: 50px;
+  border: 1px solid #616161;
+  background-color: transparent;
+  color: #fff;
+  font-size: 1.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.resumeCheckerButton:hover {
+  background: #ffffff;
+  background: linear-gradient(to bottom, #ffffff 10%, #a560ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  border: 2px solid #a560ff;
+}
+
+.contactFormContainer {
+  display: flex;
+  align-items: center;
+  border: 1px solid rgb(158, 158, 158);
+  border-radius: 10px;
+  padding: 15px 30px;
+  margin-bottom: 50px;
+  background: #ffffff;
+  background: linear-gradient(to bottom, #000000 10%, var(--text) 100%);
+}
+
+.contactFormContainerLeft {
+  flex: 1.75;
+}
+
+.contactFormContainerLeft > img {
+  width: 100%;
+}
+
+.contactFormContainerLeft {
+  opacity: 0;
+  transform: translateX(-250px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+  will-change: transform, opacity;
+}
+
+.contactFormContainerRight {
+  opacity: 0;
+  transform: translateX(250px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+  will-change: transform, opacity;
+}
+
+.slideInLefts {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slideInRights {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.contactFormContainerRight {
+  flex: 2;
+}
+
+.contactFormContainerRight > h2 {
+  font-size: 30px;
+  background: #ffffff;
+  background: linear-gradient(to bottom, #ffffff 25%, #a560ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 550;
+}
+.contactFormContainerRight > p {
+  font-size: 20px;
+  color: white;
+  font-weight: 200;
+  line-height: 26px;
+  margin-top: 15px;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 40px;
+}
+.formContainer > input,
+.formContainer > textarea {
+  padding: 16px;
+  border-radius: 10px;
+  color: white;
+  background-color: transparent;
+  font-size: 17px;
+  border: 1px solid rgb(222, 222, 222);
+  outline: none;
+}
+
+.formContainer > textarea {
+  max-width: 100%;
+  min-height: 150px;
+}
+.formContainer > button {
+  width: 25%;
+  padding: 10px;
+  font-size: 25px;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1px solid grey;
+  outline: none;
+  margin-top: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .contactUsContainer {
+    padding: 20px;
+  }
+
+  .whyChooseUsContainer {
+    margin-bottom: 40px;
+  }
+
+  .whyChooseUsContainer > h1 {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 550;
+  }
+  .whyChooseUsContainer > h2 {
+    width: 100%;
+    margin: auto;
+    color: white;
+    text-align: center;
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: lighter;
+    margin-bottom: 20px;
+  }
+
+  .resumeCheckerCta {
+    display: flex;
+    justify-content: center;
+  }
+
+  .resumeCheckerCta > .resumeCheckerButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    column-gap: 7px;
+  }
+
+  .resumeCheckerButton {
+    width: 100%;
+    padding: 15px;
+    border-radius: 50px;
+    border: 1px solid #616161;
+    background-color: transparent;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .contactFormContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid grey;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 50px;
+  }
+
+  .contactFormContainerLeft {
+    flex: 1;
+  }
+
+  .contactFormContainerLeft > img {
+    width: 100%;
+  }
+
+  .contactFormContainerRight {
+    flex: 1;
+  }
+
+  .contactFormContainerRight > h2 {
+    font-size: 22px;
+    color: white;
+    font-weight: 550;
+    margin-top: 20px;
+  }
+  .contactFormContainerRight > p {
+    font-size: 16px;
+    color: white;
+    font-weight: 200;
+    line-height: 24px;
+    margin-top: 10px;
+  }
+
+  .formContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  .formContainer > input,
+  .formContainer > textarea {
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+    background-color: transparent;
+    font-size: 16px;
+    border: 1px solid grey;
+    outline: none;
+  }
+
+  .formContainer > textarea {
+    max-width: 100%;
+    min-height: 100px;
+  }
+  .formContainer > button {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid grey;
+    outline: none;
+    margin-top: 10px;
+  }
+}

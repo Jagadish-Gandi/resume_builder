@@ -1,0 +1,33 @@
+.navbarContainer {
+  padding: 10px 40px;
+  padding-left: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 30px;
+  background: #b52cf8;
+  background: linear-gradient(to right, #b52cf8 0%, #6f00ff 100%);
+}
+.navbarContainer > div > h1 {
+  color: white;
+  font-weight: 600;
+  font-style: italic;
+}
+.navbarRight {
+  display: flex;
+  align-items: center;
+  column-gap: 28px;
+}
+.navbarRight > div > svg {
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.profileDiv {
+  display: flex;
+  align-items: center;
+  column-gap: 7px;
+  color: white;
+  font-size: 17px;
+}

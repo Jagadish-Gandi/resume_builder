@@ -1,0 +1,32 @@
+.navbarContainer {
+  padding: 14px 40px;
+  padding-left: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 30px;
+  background-color: var(--primary);
+}
+.navbarContainer > div > h1 {
+  color: white;
+  font-weight: 600;
+  font-style: italic;
+}
+.navbarRight {
+  display: flex;
+  align-items: center;
+  column-gap: 28px;
+}
+.navbarRight > div > svg {
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.profileDiv {
+  display: flex;
+  align-items: center;
+  column-gap: 7px;
+  color: white;
+  font-size: 17px;
+}

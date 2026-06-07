@@ -1,0 +1,90 @@
+.collegeLogsContainer {
+  width: 100%;
+}
+.tableContainer {
+  width: 100%;
+  min-height: 50vh;
+  border-radius: 4px;
+  padding-inline: 30px;
+  margin-top: 30px;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dataTable > thead {
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  border-radius: 7px;
+}
+
+.dataTable th {
+  font-size: 18px;
+  padding: 12px;
+  text-align: left;
+  color: gray;
+}
+
+.dataTable td {
+  padding: 10px 10px;
+  text-align: left;
+  font-weight: 16px;
+}
+
+.dataTable th {
+  font-weight: 550;
+}
+
+.dataTable th:nth-child(1),
+.dataTable td:nth-child(1) {
+  width: 20%;
+  padding-left: 10px;
+}
+
+.dataTable th:nth-child(2),
+.dataTable td:nth-child(2) {
+  width: 20%;
+  text-align: center;
+}
+
+.dataTable th:nth-child(3),
+.dataTable td:nth-child(3) {
+  width: 20%;
+  text-align: center;
+}
+
+.dataTable th:nth-child(4),
+.dataTable td:nth-child(4) {
+  width: 30%;
+  font-size: 15px;
+}
+
+.dataTable th:nth-child(5),
+.dataTable td:nth-child(5) {
+  width: 10%;
+  text-align: center;
+}
+
+.statusDropdown {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  outline: none;
+}
+
+.statusDropdown:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.updatingIndicator {
+  margin-left: 8px;
+  color: #666;
+  font-size: 0.9em;
+}
+
+.statusDropdown option {
+  padding: 8px;
+}

@@ -1,0 +1,467 @@
+.plansContainer {
+  padding-bottom: 100px;
+}
+.plansOptionsContainer {
+  min-height: 100vh;
+  background-image: url("/planbg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 30px;
+}
+.plansOptionsContainer > h1 {
+  text-align: center;
+  color: white;
+  font-size: 65px;
+  font-weight: 550;
+}
+
+.plansOptions {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding-inline: 60px;
+  margin-top: 50px;
+}
+
+.plansOptions > div {
+  width: 30%;
+  border: 2px solid white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.planTitle {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.planPrice {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 60px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.price > span {
+  font-size: 18px;
+  font-weight: 100;
+  margin-left: 10px;
+}
+
+.priceDescription {
+  font-size: 18px;
+  text-align: left;
+}
+
+.planLimit,
+.planDiscount {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.planFeatures {
+  list-style: none;
+  padding: 0;
+  flex-grow: 1;
+}
+
+.planFeatures li {
+  margin: 10px 0;
+  display: flex;
+  align-items: flex-start;
+  column-gap: 10px;
+  font-size: 20px;
+}
+
+.planFeatures > li > svg {
+  color: #2a66ff;
+  font-size: 28px;
+}
+
+.buyButtonContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+.buyButton {
+  width: 70%;
+  background-color: transparent;
+  color: white;
+  border: 1px solid grey;
+  padding: 18px;
+  font-size: 26px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-weight: bold;
+}
+
+.buyButton:hover {
+  background-color: #434343;
+}
+
+@media screen and (max-width: 768px) {
+  .plansContainer {
+    padding-bottom: 50px;
+  }
+  .plansOptionsContainer {
+    min-height: 100vh;
+    background-image: url("/planbg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+  }
+  .plansOptionsContainer > h1 {
+    text-align: center;
+    color: white;
+    font-size: 22px;
+    font-weight: 550;
+  }
+
+  .plansOptions {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 14px;
+    padding-inline: 0px;
+    margin-top: 20px;
+  }
+
+  .plansOptions > div {
+    width: 100%;
+    border: 2px solid white;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    color: white;
+  }
+
+  .planTitle {
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  .planPrice {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    margin-left: 0px;
+  }
+
+  .price {
+    font-size: 28px;
+    font-weight: 550;
+    text-align: left;
+    margin-bottom: 5px;
+  }
+
+  .price > span {
+    font-size: 15px;
+    font-weight: 100;
+    margin-left: 8px;
+  }
+
+  .priceDescription {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .planLimit,
+  .planDiscount {
+    font-size: 18px;
+    margin: 0px;
+  }
+
+  .planFeatures {
+    list-style: none;
+    padding: 0;
+    flex-grow: 1;
+  }
+
+  .planFeatures li {
+    margin: 5px 0;
+    display: flex;
+    align-items: flex-start;
+    column-gap: 7px;
+    font-size: 17px;
+  }
+
+  .planFeatures > li > svg {
+    color: #2a66ff;
+    font-size: 20px;
+  }
+
+  .buyButtonContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .buyButton {
+    width: 100%;
+    background-color: transparent;
+    color: white;
+    border: 1px solid grey;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: 550;
+  }
+
+  .buyButton:hover {
+    background-color: #434343;
+  }
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+}
+
+.closeButton:hover {
+  color: #333;
+}
+
+/* Steps Indicator */
+.stepsIndicator {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 0;
+  position: relative;
+}
+
+.stepsIndicator::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #e0e0e0;
+  z-index: 1;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.step span {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  color: #666;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-weight: 550;
+}
+
+.step p {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.step.active span {
+  background-color: var(--text);
+  color: white;
+}
+
+.step.active p {
+  color: #333;
+  font-weight: bold;
+}
+
+.formStep {
+  margin: 1rem 0;
+}
+
+.formGroupDiv {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 1rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #333;
+  margin-top: 1rem;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: var(--text);
+}
+
+.paymentSummary {
+  background-color: #f9f9f9;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+}
+
+.paymentSummary p {
+  margin: 0.5rem 0;
+}
+
+.paymentNote {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 1.5rem;
+}
+
+/* Confirmation Step */
+.confirmationStep {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.successIcon {
+  width: 80px;
+  height: 80px;
+  background-color: var(--text);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+  margin: 0 auto 1.5rem;
+}
+
+.confirmationStep h3 {
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.confirmationStep p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.confirmationStep a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.confirmationStep a:hover {
+  text-decoration: underline;
+}
+
+/* Modal Actions */
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 2rem;
+}
+
+.nextButton,
+.finishButton {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--text);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.nextButton:hover,
+.finishButton:hover {
+  background-color: var(--text);
+}
+
+.nextButton:disabled {
+  background-color: var(--text);
+  cursor: not-allowed;
+}
+
+.finishButton {
+  background-color: var(--text);
+}
+
+.finishButton:hover {
+  background-color: var(--text);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .modalContent {
+    width: 95%;
+    padding: 1.5rem;
+  }
+}
